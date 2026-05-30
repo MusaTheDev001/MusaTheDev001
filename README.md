@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Musa</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=1000&center=true&vCenter=true&width=435&lines=Frontend+Engineer;Rust+Backend+Learner;Web3+Developer;Stellar+Builder;Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=1000&center=true&vCenter=true&width=435&lines=Full+Stack+Engineer;Rust+Backend+Developer;Web3+Developer;Stellar+Builder;Open+Source+Enthusiast" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 ### 👩‍💻 About Me
 
 - 🌱 I'm currently learning backend development with **Rust** and diving deep into **Web3 technologies**
-- 💼 I work as a **Frontend Engineer** crafting responsive, scalable applications
+- 💼 I work as a **Full Stack Engineer** building scalable, end-to-end applications with Node.js, Firebase, and modern web technologies
 - ⛓️ Passionate about **Stellar blockchain** and **Soroban smart contracts**
 - 🤝 I'm open to collaborating on **open source projects** and **Web3 initiatives**
 - 📫 How to reach me: **kiroworkspace001@gmail.com**
